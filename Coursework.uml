@@ -524,6 +524,185 @@
     <packagedElement xmi:type="uml:Usage" xmi:id="_XStasNObEfGSLLZnHoQO5A" client="_GmO2UNObEfGSLLZnHoQO5A" supplier="_SMj1sNOaEfGSLLZnHoQO5A"/>
     <packagedElement xmi:type="uml:Dependency" xmi:id="_0mWT4NObEfGSLLZnHoQO5A" client="_gMHLsNOYEfGSLLZnHoQO5A" supplier="_blY4MNOYEfGSLLZnHoQO5A"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_hIR8MNOcEfGWafN1T6hfYQ" name="Cloud Services"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nciz0Os7EfGU2OTDIkquzQ" name="Billing">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_42dMUutDEfGU2OTDIkquzQ" name="billingdatabase" type="_l3Aj8Os8EfGU2OTDIkquzQ" association="_42bXIOtDEfGU2OTDIkquzQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_42dzYOtDEfGU2OTDIkquzQ"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_42dzYetDEfGU2OTDIkquzQ" value="1"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_2MKC4Os7EfGU2OTDIkquzQ" name="View" visibility="private">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_CF3CgOtBEfGU2OTDIkquzQ" name="ViewBillingHistory" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_bw62AOtCEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_f1L8sOtCEfGU2OTDIkquzQ" name="ViewBill" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_f1L8setCEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_mtSc8OtCEfGU2OTDIkquzQ" name="Date" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_8bq5IOs7EfGU2OTDIkquzQ" name="Pay">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_rUbAIOtCEfGU2OTDIkquzQ" name="ChangePaymentDetails" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_rUbAIetCEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_r0_9oOtCEfGU2OTDIkquzQ" name="Pay" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_r0_9oetCEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_r0_9outCEfGU2OTDIkquzQ" name="Date" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_zFFgEOtCEfGU2OTDIkquzQ" name="Payed" isUnique="false" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_A3YPcOs8EfGU2OTDIkquzQ" name="Authenticate">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="__J580OtCEfGU2OTDIkquzQ" name="ViewBillsPermitted">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_QItAQOtDEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_SM_zQOtDEfGU2OTDIkquzQ" name="Token">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_WcddUOtDEfGU2OTDIkquzQ" name="Permitted" isUnique="false" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_bFCyAOtDEfGU2OTDIkquzQ" name="PaymentPermitted">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_bFCyAetDEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_bFCyAutDEfGU2OTDIkquzQ" name="Token">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_bFCyA-tDEfGU2OTDIkquzQ" name="Permitted" isUnique="false" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_l3Aj8Os8EfGU2OTDIkquzQ" name="BillingDatabase">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_qu_iYOtDEfGU2OTDIkquzQ" client="_l3Aj8Os8EfGU2OTDIkquzQ" supplier="_OldTkOs9EfGU2OTDIkquzQ" contract="_OldTkOs9EfGU2OTDIkquzQ"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_rO6_oOtDEfGU2OTDIkquzQ" client="_l3Aj8Os8EfGU2OTDIkquzQ" supplier="_Is7Z8Os9EfGU2OTDIkquzQ" contract="_Is7Z8Os9EfGU2OTDIkquzQ"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_MbhOwOtBEfGU2OTDIkquzQ" name="GetBill" concurrency="concurrent">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_OpVKIOtBEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_V876oOtBEfGU2OTDIkquzQ" name="Date" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_iufhkOtBEfGU2OTDIkquzQ" name="Bill" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Z5OKAOtBEfGU2OTDIkquzQ" name="SearchBills" visibility="public">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Z5OKAetBEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_uJygMOtBEfGU2OTDIkquzQ" name="Bill" isUnique="false" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EJavaObject"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_71wg8OtBEfGU2OTDIkquzQ" name="PayBill" concurrency="concurrent">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_71wg8etBEfGU2OTDIkquzQ" name="CustomerID" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_71wg8utBEfGU2OTDIkquzQ" name="Payed" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_71wg8-tBEfGU2OTDIkquzQ" name="Date" isUnique="false">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_71wg9OtBEfGU2OTDIkquzQ" name="Payed" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_IPXh8OtCEfGU2OTDIkquzQ" name="AddUsageMetrics" isQuery="true"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_MZDUIOtCEfGU2OTDIkquzQ" name="UpdatePaymentPlan" isQuery="true"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_nkxGQOs8EfGU2OTDIkquzQ" name="Bill">
+      <generalization xmi:type="uml:Generalization" xmi:id="_96dRsOtDEfGU2OTDIkquzQ" general="_l3Aj8Os8EfGU2OTDIkquzQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_e_RlMOs-EfGU2OTDIkquzQ" name="Ammount" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_kERwIOs-EfGU2OTDIkquzQ" name="DateIssued" isUnique="false" isReadOnly="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_uWsbIOs-EfGU2OTDIkquzQ" name="DateStarted" visibility="public" isUnique="false" isReadOnly="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_5TaAUOs-EfGU2OTDIkquzQ" name="CustomerID" isUnique="false" isReadOnly="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_EkQpgOs_EfGU2OTDIkquzQ" name="CloudStorageUsed" isUnique="false" isReadOnly="true" isDerived="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_K_Y54Os_EfGU2OTDIkquzQ" name="CloudComputeUsed" isReadOnly="true" isDerived="true"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ZylL8OtAEfGU2OTDIkquzQ" name="Pay">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_hhpJYOtAEfGU2OTDIkquzQ" name="Payed" direction="return" effect="update">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_oYZioOs8EfGU2OTDIkquzQ" name="PaymentPlan">
+      <generalization xmi:type="uml:Generalization" xmi:id="_9Ivg4OtDEfGU2OTDIkquzQ" general="_l3Aj8Os8EfGU2OTDIkquzQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WrqTwOs_EfGU2OTDIkquzQ" name="CustomerID" isReadOnly="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ad52UOs_EfGU2OTDIkquzQ" name="PayInterval" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_cujDQOs_EfGU2OTDIkquzQ" name="FlatRate" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pe8MkOs_EfGU2OTDIkquzQ" name="CloudStorageRate" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_pome4Os_EfGU2OTDIkquzQ" name="CloudComputeRate" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_qQXCcOs_EfGU2OTDIkquzQ" name="EncryptedPaymentDetails" visibility="public" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_qWitgOtAEfGU2OTDIkquzQ" name="CreateBill"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_qE4SkOs8EfGU2OTDIkquzQ" name="UsageMetrics">
+      <generalization xmi:type="uml:Generalization" xmi:id="_8P7pkOtDEfGU2OTDIkquzQ" general="_l3Aj8Os8EfGU2OTDIkquzQ"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_OlnZsOs_EfGU2OTDIkquzQ" name="CustomerID" isUnique="false" isReadOnly="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_SOQUUOs_EfGU2OTDIkquzQ" name="CloudStorageUsed" isUnique="false" isReadOnly="true" isDerived="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_SzyqUOs_EfGU2OTDIkquzQ" name="CloudComputeUsed" isReadOnly="true" isDerived="true"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_T5ypEOs_EfGU2OTDIkquzQ" name="Date" visibility="public" isUnique="false" isReadOnly="true">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_JNhwIOs-EfGU2OTDIkquzQ" name="Payed" visibility="private" isUnique="false" aggregation="shared">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedAttribute>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_Is7Z8Os9EfGU2OTDIkquzQ" name="UpdateSubscription">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Ies-cOtCEfGU2OTDIkquzQ" name="UpdatePaymentPlan" isQuery="true"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_OldTkOs9EfGU2OTDIkquzQ" name="RecordUsage">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_DxAgQOtCEfGU2OTDIkquzQ" name="AddUsageMetrics" isQuery="true"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_vQVmoOtDEfGU2OTDIkquzQ" client="_nciz0Os7EfGU2OTDIkquzQ" supplier="_A3YPcOs8EfGU2OTDIkquzQ"/>
+    <packagedElement xmi:type="uml:Realization" xmi:id="_vy46EOtDEfGU2OTDIkquzQ" client="_nciz0Os7EfGU2OTDIkquzQ" supplier="_8bq5IOs7EfGU2OTDIkquzQ"/>
+    <packagedElement xmi:type="uml:Realization" xmi:id="_waXw0OtDEfGU2OTDIkquzQ" client="_nciz0Os7EfGU2OTDIkquzQ" supplier="_2MKC4Os7EfGU2OTDIkquzQ"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_42bXIOtDEfGU2OTDIkquzQ" memberEnd="_42dMUutDEfGU2OTDIkquzQ _42dzYutDEfGU2OTDIkquzQ">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_42dMUOtDEfGU2OTDIkquzQ" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_42dMUetDEfGU2OTDIkquzQ" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_42dzYutDEfGU2OTDIkquzQ" name="billing" type="_nciz0Os7EfGU2OTDIkquzQ" association="_42bXIOtDEfGU2OTDIkquzQ"/>
+    </packagedElement>
     <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_beu_kNz5EfGtRKAdkFZRbQ">
       <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_be3icNz5EfGtRKAdkFZRbQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
         <references xmi:type="ecore:EPackage" href="http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"/>
