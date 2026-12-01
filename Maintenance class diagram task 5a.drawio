@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="AsRtTZj-Yy9tQPQCHqQt">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pian5ylSopAu5stKaknJ-1" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="maintenanceCategory" vertex="1">
+          <mxGeometry height="184" width="180" x="460" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-2" parent="pian5ylSopAu5stKaknJ-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- location: string&lt;div&gt;- Mtype: string&lt;/div&gt;&lt;div&gt;- wType: string&lt;/div&gt;&lt;div&gt;+ maintainanceCategory()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-3" parent="pian5ylSopAu5stKaknJ-1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="180" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-4" parent="pian5ylSopAu5stKaknJ-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ location(): string&lt;div&gt;+ maintainanceType(): string&lt;/div&gt;&lt;div&gt;+ workerType(): string&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="86" width="180" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="maintenanceRequest" vertex="1">
+          <mxGeometry height="270.5" width="180" x="120" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-6" parent="pian5ylSopAu5stKaknJ-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: int&lt;div&gt;- description: string&lt;/div&gt;&lt;div&gt;- date: date/time&lt;/div&gt;&lt;div&gt;- status: string&lt;/div&gt;&lt;div&gt;- location: string&lt;/div&gt;&lt;div&gt;+ maintenanceRequest()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="101.5" width="180" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-7" parent="pian5ylSopAu5stKaknJ-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="180" y="127.5" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-8" parent="pian5ylSopAu5stKaknJ-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ requestID(): int&lt;div&gt;+ getID(): int&lt;br&gt;&lt;div&gt;+ checkID(): void&lt;/div&gt;&lt;/div&gt;&lt;div&gt;+ description(): string&lt;/div&gt;&lt;div&gt;+ dateSubmitted(): date/time&lt;/div&gt;&lt;div&gt;+ getStatus(): string&lt;/div&gt;&lt;div&gt;+ getLocation(): string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="180" y="135.5" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-13" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="maintenaceAttachment" vertex="1">
+          <mxGeometry height="208" width="160" x="460" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-14" parent="pian5ylSopAu5stKaknJ-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- fileName: string&lt;div&gt;- id: int&lt;/div&gt;&lt;div&gt;+ maintenanceAttachment()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="160" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-15" parent="pian5ylSopAu5stKaknJ-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="160" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-16" parent="pian5ylSopAu5stKaknJ-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ attachementID(): int&lt;div&gt;+ fileLocation(): void&lt;/div&gt;&lt;div&gt;+ fileName(): string&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="160" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-25" edge="1" parent="1" source="pian5ylSopAu5stKaknJ-4" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.011;exitY=-0.04;exitDx=0;exitDy=0;exitPerimeter=0;" target="pian5ylSopAu5stKaknJ-6" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="340" as="sourcePoint" />
+            <mxPoint x="480" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pian5ylSopAu5stKaknJ-26" edge="1" parent="1" source="pian5ylSopAu5stKaknJ-8" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.007;exitY=0.144;exitDx=0;exitDy=0;exitPerimeter=0;" target="pian5ylSopAu5stKaknJ-15" value="">
+          <mxGeometry height="100" relative="1" width="100" x="0.0102" as="geometry">
+            <mxPoint x="380" y="340" as="sourcePoint" />
+            <mxPoint x="480" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
